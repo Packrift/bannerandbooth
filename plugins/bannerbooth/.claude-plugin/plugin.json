@@ -1,0 +1,12 @@
+{
+  "name": "bannerbooth",
+  "version": "1.0.0",
+  "description": "Plan trade show displays, check artwork and help buyers order from Banner & Booth.",
+  "author": { "name": "Banner & Booth", "email": "support@bannerandbooth.com" },
+  "homepage": "https://docs.bannerandbooth.com",
+  "privacyPolicyUrl": "https://bannerandbooth.com/policies/privacy-policy",
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/bannerandbooth/bannerandbooth",
+  "license": "MIT",
+  "keywords": ["trade-show", "booth", "large-format-printing", "artwork", "mcp"]
+}

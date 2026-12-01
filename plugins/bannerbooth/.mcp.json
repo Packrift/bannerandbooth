@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bannerbooth": {
+      "type": "http",
+      "url": "https://mcp.bannerandbooth.com/mcp"
+    }
+  }
+}
