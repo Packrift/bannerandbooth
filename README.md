@@ -4,7 +4,7 @@ Search the Banner & Booth trade show display catalog, plan a booth around your b
 
 ## Claude Code plugin
 
-Run these in Claude Code after the repository is available on GitHub.
+Run these in Claude Code.
 
 ```text
 /plugin marketplace add bannerandbooth/bannerandbooth
@@ -15,13 +15,13 @@ Then run `/reload-plugins` and use `/bannerbooth:trade-show-booth-planner` or `/
 
 ## CLI
 
-Requires Node.js 18 or later. Run the hosted release with npm's `npx` launcher.
+Requires Node.js 18 or later.
 
 ```sh
-npx -y https://mcp.bannerandbooth.com/cli/bannerbooth-1.1.1.tgz search "retractable" --limit 3 --json
+npx bannerbooth search "retractable" --limit 3 --json
 ```
 
-The source is in [`cli/`](cli/). Run `node cli/bannerbooth.mjs --help` from a checkout to see all commands. [`examples/`](examples/) includes read-only CLI and HTTP examples.
+Find the release on [npm](https://www.npmjs.com/package/bannerbooth) or use the [hosted tarball](https://mcp.bannerandbooth.com/cli/bannerbooth-1.1.1.tgz) with `npx`. The source is in [`cli/`](cli/). Run `npx bannerbooth --help` for all commands. [`examples/`](examples/) includes read-only CLI and HTTP examples.
 
 ## MCP and Agent Skills
 
@@ -30,6 +30,6 @@ The source is in [`cli/`](cli/). Run `node cli/bannerbooth.mjs --help` from a ch
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.bannerandbooth%2Fmcp/versions/latest) and [server manifest](server.json)
 - [API and MCP documentation](https://docs.bannerandbooth.com)
 
-Install the three skills on their own with `npx skills add bannerandbooth/bannerandbooth` once the repository is public.
+Install the three skills on their own with `npx skills add bannerandbooth/bannerandbooth`.
 
 Use [support@bannerandbooth.com](mailto:support@bannerandbooth.com) for questions about the API or a product.
